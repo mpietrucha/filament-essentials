@@ -89,8 +89,8 @@ class UpgradeFilament extends Command
 
         $this->replace(
             $interactsWithActions,
-            $from = '$resolvedAction->getRootGroup()?->record($record) ?? $resolvedAction->record($record)',
-            sprintf('$resolvedAction = %s::resolve(%s)', $tableColumnAction, $from),
+            $from = '$resolvedAction->getRootGroup()?->record($record) ?? $resolvedAction->record($record);',
+            sprintf('%s $resolvedAction = %s::resolve($resolvedAction);', $from, $tableColumnAction),
         );
 
         $textColumn = ClassNamespace::canonicalize(TextColumn::class);
