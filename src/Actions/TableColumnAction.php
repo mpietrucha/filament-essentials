@@ -6,7 +6,7 @@ namespace Mpietrucha\Filament\Essentials\Actions;
 
 use Closure;
 use Filament\Actions\Action;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exception\LogicException;
 
 class TableColumnAction extends Action
 {
@@ -38,7 +38,7 @@ class TableColumnAction extends Action
         $action = $this->resolveActionUsing |> $this->evaluate(...);
 
         if (! $action instanceof Action) {
-            RuntimeException::throw('Table column action must resolve to Action instance');
+            LogicException::throw('Table column action must resolve to Action instance');
         }
 
         $this->getName() |> $action->name(...);

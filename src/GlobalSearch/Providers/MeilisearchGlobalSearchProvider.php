@@ -12,7 +12,6 @@ use Meilisearch\Endpoints\Indexes;
 use Meilisearch\Search\SearchResult;
 use Mpietrucha\Filament\Essentials\GlobalSearch\Providers\Concerns\InteractsWithScout;
 use Mpietrucha\Support\Arr;
-use Mpietrucha\Support\Exception\BadMethodCallException;
 use Mpietrucha\Support\Exception\RuntimeException;
 
 /**
@@ -102,7 +101,7 @@ class MeilisearchGlobalSearchProvider extends ScoutGlobalSearchProvider
      */
     protected static function getCurrentSearchFormattedHit(): array
     {
-        return static::$currentSearchFormattedHit ?? BadMethodCallException::throw('Current search formatted hit is not initialized');
+        return static::$currentSearchFormattedHit ?? RuntimeException::throw('Current search formatted hit is not initialized');
     }
 
     protected static function beforeSearchResult(string $resource, Model $record): void

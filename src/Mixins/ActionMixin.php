@@ -6,7 +6,7 @@ use Filament\Actions\Action;
 use Filament\Support\Enums\Operation;
 use Mpietrucha\Filament\Essentials\Actions\ActionOperations;
 use Mpietrucha\Filament\Essentials\Record;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exception\LogicException;
 
 /**
  * @phpstan-require-extends Action
@@ -22,7 +22,7 @@ trait ActionMixin
 
     public function getOperation(): Operation
     {
-        return ActionOperations::get($this) ?? RuntimeException::throw('Cannot resolve operation for this Action instance');
+        return ActionOperations::get($this) ?? LogicException::throw('Cannot resolve operation for this Action instance');
     }
 
     public function alwaysCancelParentActions(): static

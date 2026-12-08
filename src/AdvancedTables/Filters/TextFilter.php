@@ -19,7 +19,7 @@ use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Attributes\TextAttribute;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Operators\TextOperator;
 use Mpietrucha\Support\Arr;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exception\LogicException;
 use Mpietrucha\Support\Str;
 use Throwable;
 
@@ -81,7 +81,7 @@ if (class_exists(ArchilexTextFilter::class)) {
                 /** @var array<Component> $gridComponents */
                 $gridComponents = $grid->getDefaultChildComponents();
             } catch (Throwable) {
-                RuntimeException::throw('Unsupported filter schema implementation');
+                LogicException::throw('Unsupported filter schema implementation');
             }
 
             $input = Arr::first($gridComponents);

@@ -7,7 +7,7 @@ use Filament\Panel;
 use Filament\Resources\Resource;
 use Mpietrucha\Support\Arr;
 use Mpietrucha\Support\Exception\InvalidArgumentException;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exception\LogicException;
 use Mpietrucha\Support\Instance;
 
 /**
@@ -57,7 +57,7 @@ trait HasResource
     public function getDefaultResource(): string
     {
         /** @phpstan-ignore nullCoalesce.property */
-        return $this->defaultResource ?? RuntimeException::throw('Plugin default resource must be initialized');
+        return $this->defaultResource ?? LogicException::throw('Plugin default resource must be initialized');
     }
 
     /**
