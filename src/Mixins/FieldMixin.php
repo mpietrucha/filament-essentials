@@ -21,8 +21,7 @@ trait FieldMixin
      */
     public function translate(null|array|LocaleInterface|string $requiredLocales = null, null|LocaleInterface|string $defaultLocale = null): Tabs
     {
-        /** @phpstan-ignore argument.type */
-        $requiredLocales = Collection::wrap($requiredLocales)->map(static function (mixed $requiredLocale): string {
+        $requiredLocales = Collection::wrap($requiredLocales)->map(static function (mixed $requiredLocale): ?string {
             if ($requiredLocale instanceof LocaleInterface) {
                 return $requiredLocale->code();
             }
