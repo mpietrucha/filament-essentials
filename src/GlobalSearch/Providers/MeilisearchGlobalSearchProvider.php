@@ -13,6 +13,7 @@ use Meilisearch\Search\SearchResult;
 use Mpietrucha\Filament\Essentials\GlobalSearch\Providers\Concerns\InteractsWithScout;
 use Mpietrucha\Support\Arr;
 use Mpietrucha\Support\Exception\BadMethodCallException;
+use Mpietrucha\Support\Exception\RuntimeException;
 
 /**
  * @phpstan-import-type ScoutKey from InteractsWithScout
@@ -93,7 +94,7 @@ class MeilisearchGlobalSearchProvider extends ScoutGlobalSearchProvider
      */
     protected static function getCurrentSearchHits(): Collection
     {
-        return static::$currentSearchHits ?? BadMethodCallException::throw('Current search hits collection is not initialized');
+        return static::$currentSearchHits ?? RuntimeException::throw('Current search hits collection is not initialized');
     }
 
     /**
