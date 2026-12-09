@@ -1,12 +1,12 @@
 <?php
 
-namespace Mpietrucha\Filament\Essentials\Money\AdvancedTables\Filters;
+namespace Mpietrucha\Filament\Essentials\Money\AdvancedTables\Filament;
 
 use Archilex\AdvancedTables\Filament\Filter as ArchilexFilter;
 use Brick\Money\Money;
 use Closure;
 use Illuminate\Database\Eloquent\Builder;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filament\Indicator;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\AdvancedFilter;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Attributes\TextAttribute;

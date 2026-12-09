@@ -6,7 +6,7 @@ namespace Mpietrucha\Filament\Essentials\Actions;
 
 use Closure;
 use Filament\Actions\Action;
-use Mpietrucha\Support\Exception\LogicException;
+use Mpietrucha\Support\Exceptions\LogicException;
 
 class TableColumnAction extends Action
 {

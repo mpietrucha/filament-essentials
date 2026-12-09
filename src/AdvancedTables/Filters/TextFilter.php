@@ -15,11 +15,11 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Support\Collection;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Attributes\TextAttribute;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Operators\TextOperator;
 use Mpietrucha\Support\Arr;
-use Mpietrucha\Support\Exception\LogicException;
+use Mpietrucha\Support\Exceptions\LogicException;
 use Mpietrucha\Support\Str;
 use Throwable;
 

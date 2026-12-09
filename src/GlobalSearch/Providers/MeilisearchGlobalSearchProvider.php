@@ -12,7 +12,7 @@ use Meilisearch\Endpoints\Indexes;
 use Meilisearch\Search\SearchResult;
 use Mpietrucha\Filament\Essentials\GlobalSearch\Providers\Concerns\InteractsWithScout;
 use Mpietrucha\Support\Arr;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exceptions\RuntimeException;
 
 /**
  * @phpstan-import-type ScoutKey from InteractsWithScout

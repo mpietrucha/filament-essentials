@@ -6,7 +6,7 @@ use Filament\Actions\Action;
 use Filament\Support\Enums\Operation;
 use Mpietrucha\Filament\Essentials\Actions\ActionOperations;
 use Mpietrucha\Filament\Essentials\Record;
-use Mpietrucha\Support\Exception\LogicException;
+use Mpietrucha\Support\Exceptions\LogicException;
 
 /**
  * @phpstan-require-extends Action

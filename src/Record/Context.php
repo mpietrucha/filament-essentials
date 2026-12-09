@@ -6,7 +6,7 @@ use Closure;
 use Filament\Support\Components\Component;
 use Illuminate\Database\Eloquent\Model;
 use Mpietrucha\Support\Concerns\Makeable;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exceptions\RuntimeException;
 use Mpietrucha\Support\Forward\Concerns\Forwardable;
 
 /**

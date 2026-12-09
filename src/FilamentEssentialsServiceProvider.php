@@ -24,8 +24,8 @@ use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
 use Guava\FilamentModalRelationManagers\Actions\RelationManagerAction;
 use Livewire\Component;
-use Mpietrucha\Filament\Essentials\Console\Commands\GeneratePolicies;
-use Mpietrucha\Filament\Essentials\Console\Commands\UpgradeFilament;
+use Mpietrucha\Filament\Essentials\Console\Commands\GeneratePoliciesCommand;
+use Mpietrucha\Filament\Essentials\Console\Commands\UpgradeFilamentCommand;
 use Mpietrucha\Filament\Essentials\Mixins\ActionMixin;
 use Mpietrucha\Filament\Essentials\Mixins\AttachActionMixin;
 use Mpietrucha\Filament\Essentials\Mixins\CheckboxListMixin;
@@ -80,8 +80,8 @@ class FilamentEssentialsServiceProvider extends PackageServiceProvider
         ]);
 
         $package->hasCommands([
-            UpgradeFilament::class,
-            GeneratePolicies::class,
+            UpgradeFilamentCommand::class,
+            GeneratePoliciesCommand::class,
         ]);
     }
 

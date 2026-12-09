@@ -3,7 +3,7 @@
 namespace Mpietrucha\Filament\Essentials\AdvancedTables\Concerns;
 
 use Archilex\AdvancedTables\AdvancedTables;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 
 if (trait_exists(AdvancedTables::class)) {
     /**

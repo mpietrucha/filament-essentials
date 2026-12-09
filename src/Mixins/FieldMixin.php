@@ -6,7 +6,7 @@ use Filament\Forms\Components\Field;
 use Filament\Schemas\Components\Tabs;
 use Illuminate\Support\Collection;
 use Mpietrucha\Laravel\Essentials\Locale;
-use Mpietrucha\Laravel\Essentials\Locale\Enums\Contracts\LocaleInterface;
+use Mpietrucha\Laravel\Essentials\Locale\Enum\Contracts\LocaleInterface;
 use Mpietrucha\Support\Str;
 
 /**

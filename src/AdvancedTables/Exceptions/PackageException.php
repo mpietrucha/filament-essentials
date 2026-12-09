@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Mpietrucha\Filament\Essentials\AdvancedTables\Exception;
+namespace Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions;
 
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exceptions\RuntimeException;
 
 class PackageException extends RuntimeException
 {

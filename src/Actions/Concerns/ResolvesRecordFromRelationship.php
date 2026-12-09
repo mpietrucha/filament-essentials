@@ -4,7 +4,7 @@ namespace Mpietrucha\Filament\Essentials\Actions\Concerns;
 
 use Filament\Actions\Action;
 use Illuminate\Database\Eloquent\Model;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exceptions\RuntimeException;
 use Mpietrucha\Support\Instance;
 
 /**

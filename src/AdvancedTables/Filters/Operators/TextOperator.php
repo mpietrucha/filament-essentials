@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Mpietrucha\Filament\Essentials\AdvancedTables\Filters\Operators;
 
 use Archilex\AdvancedTables\Filters\Operators\TextOperator as ArchilexTextOperator;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 
 if (class_exists(ArchilexTextOperator::class)) {
     class TextOperator extends ArchilexTextOperator

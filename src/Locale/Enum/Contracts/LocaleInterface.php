@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Mpietrucha\Filament\Essentials\Locale\Enums\Contracts;
+namespace Mpietrucha\Filament\Essentials\Locale\Enum\Contracts;
 
 use Filament\Schemas\Schema;
 use Filament\Tables\Table;
-use Mpietrucha\Filament\Essentials\Enums\Contracts\EnumInterface;
-use Mpietrucha\Laravel\Essentials\Locale\Enums\Contracts\LocaleInterface as LaravelEssentialsLocaleInterface;
+use Mpietrucha\Filament\Essentials\Enum\Contracts\EnumInterface;
+use Mpietrucha\Laravel\Essentials\Locale\Enum\Contracts\LocaleInterface as LaravelEssentialsLocaleInterface;
 
 interface LocaleInterface extends EnumInterface, LaravelEssentialsLocaleInterface
 {

@@ -10,7 +10,7 @@ use Filament\Tables\Filters\BaseFilter;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Collection;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filament\Indicator;
 use Mpietrucha\Support\Arr;
 

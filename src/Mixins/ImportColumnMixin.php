@@ -5,9 +5,9 @@ namespace Mpietrucha\Filament\Essentials\Mixins;
 use Closure;
 use Filament\Actions\Imports\ImportColumn;
 use Illuminate\Support\Collection;
-use Mpietrucha\Filament\Essentials\Enums\Contracts\EnumInterface;
+use Mpietrucha\Filament\Essentials\Enum\Contracts\EnumInterface;
 use Mpietrucha\Laravel\Essentials\Locale;
-use Mpietrucha\Laravel\Essentials\Locale\Enums\Contracts\LocaleInterface;
+use Mpietrucha\Laravel\Essentials\Locale\Enum\Contracts\LocaleInterface;
 use Mpietrucha\Support\Arr;
 use Mpietrucha\Support\Enum;
 

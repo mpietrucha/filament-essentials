@@ -6,8 +6,8 @@ namespace Mpietrucha\Filament\Essentials\Resources\Discounts\Enums;
 
 use Filament\Support\Contracts\HasColor;
 use Mpietrucha\Filament\Essentials\Colors\ColorVariant;
-use Mpietrucha\Filament\Essentials\Enums\Concerns\InteractsWithEnum;
-use Mpietrucha\Filament\Essentials\Enums\Contracts\EnumInterface;
+use Mpietrucha\Filament\Essentials\Enum\Concerns\InteractsWithEnum;
+use Mpietrucha\Filament\Essentials\Enum\Contracts\EnumInterface;
 
 enum DiscountStatus: string implements EnumInterface, HasColor
 {

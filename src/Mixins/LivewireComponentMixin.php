@@ -10,7 +10,7 @@ use Livewire\Component;
 use Mpietrucha\Filament\Essentials\Actions\CreateAction;
 use Mpietrucha\Filament\Essentials\Actions\EditAction;
 use Mpietrucha\Filament\Essentials\Actions\ViewAction;
-use Mpietrucha\Support\Exception\LogicException;
+use Mpietrucha\Support\Exceptions\LogicException;
 use Mpietrucha\Support\Instance;
 use Mpietrucha\Support\Str;
 

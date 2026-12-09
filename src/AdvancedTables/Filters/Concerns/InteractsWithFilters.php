@@ -9,7 +9,7 @@ use Archilex\AdvancedTables\Filters\SelectFilter;
 use Filament\Tables\Columns\Column;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\BaseFilter;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 use Mpietrucha\Filament\Essentials\AdvancedTables\Filters\TextFilter;
 
 if (class_exists(BooleanFilter::class) && class_exists(DateFilter::class) && class_exists(NumericFilter::class) && class_exists(SelectFilter::class) && class_exists(TextFilter::class)) {

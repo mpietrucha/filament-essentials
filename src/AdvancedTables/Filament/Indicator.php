@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Mpietrucha\Filament\Essentials\AdvancedTables\Filament;
 
 use Archilex\AdvancedTables\Filament\Indicator as ArchilexIndicator;
-use Mpietrucha\Filament\Essentials\AdvancedTables\Exception\PackageException;
+use Mpietrucha\Filament\Essentials\AdvancedTables\Exceptions\PackageException;
 use Mpietrucha\Laravel\Essentials\Qualifier;
 
 if (class_exists(ArchilexIndicator::class)) {

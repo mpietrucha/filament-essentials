@@ -1,6 +1,6 @@
 <?php
 
-namespace Mpietrucha\Filament\Essentials\Plugins\FilamentSocialitePlugin;
+namespace Mpietrucha\Filament\Essentials\FilamentSocialite;
 
 use Mpietrucha\Laravel\Essentials\Blade\Icon;
 

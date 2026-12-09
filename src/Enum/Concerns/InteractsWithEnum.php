@@ -1,11 +1,11 @@
 <?php
 
-namespace Mpietrucha\Filament\Essentials\Enums\Concerns;
+namespace Mpietrucha\Filament\Essentials\Enum\Concerns;
 
 use BackedEnum;
-use Mpietrucha\Filament\Essentials\Enums\Contracts\EnumInterface;
+use Mpietrucha\Filament\Essentials\Enum\Contracts\EnumInterface;
 use Mpietrucha\Laravel\Essentials\Locale;
-use Mpietrucha\Laravel\Essentials\Translations\Qualifiers\KeyQualifier;
+use Mpietrucha\Laravel\Essentials\Translation\Qualifiers\KeyQualifier;
 use Mpietrucha\Support\Str;
 
 /**
@@ -13,7 +13,7 @@ use Mpietrucha\Support\Str;
  */
 trait InteractsWithEnum
 {
-    use \Mpietrucha\Support\Enums\Concerns\InteractsWithEnum;
+    use \Mpietrucha\Support\Enum\Concerns\InteractsWithEnum;
 
     /**
      * @return class-string<static>

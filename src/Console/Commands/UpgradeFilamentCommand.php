@@ -11,7 +11,7 @@ use Mpietrucha\Support\ClassNamespace;
 use Mpietrucha\Support\Filesystem;
 use Mpietrucha\Support\Str;
 
-class UpgradeFilament extends Command
+class UpgradeFilamentCommand extends Command
 {
     /**
      * @var string

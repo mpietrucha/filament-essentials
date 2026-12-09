@@ -4,7 +4,7 @@ namespace Mpietrucha\Filament\Essentials\Colors;
 
 use Filament\Support\Facades\FilamentColor;
 use Mpietrucha\Support\Concerns\Makeable;
-use Mpietrucha\Support\Exception\RuntimeException;
+use Mpietrucha\Support\Exceptions\RuntimeException;
 use Stringable;
 
 class ColorVariant implements Stringable

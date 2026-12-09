@@ -9,7 +9,7 @@ use Mpietrucha\Laravel\Essentials\Console\Commands\Concerns\InteractsWithLint;
 use Mpietrucha\Support\Filesystem;
 use Mpietrucha\Support\Finder;
 
-class GeneratePolicies extends Command
+class GeneratePoliciesCommand extends Command
 {
     use InteractsWithLint;
 

@@ -6,8 +6,8 @@ use Filament\Contracts\Plugin;
 use Filament\Panel;
 use Filament\Resources\Resource;
 use Mpietrucha\Support\Arr;
-use Mpietrucha\Support\Exception\InvalidArgumentException;
-use Mpietrucha\Support\Exception\LogicException;
+use Mpietrucha\Support\Exceptions\InvalidArgumentException;
+use Mpietrucha\Support\Exceptions\LogicException;
 use Mpietrucha\Support\Instance;
 
 /**
