@@ -128,8 +128,8 @@ class EssentialsPlugin extends Plugin
             $panel->plugin($plugin);
         }
 
-        if ($translstions = $this->translations) {
-            value($translstions, $plugin = TranslationsPlugin::make());
+        if ($translations = $this->translations) {
+            value($translations, $plugin = TranslationsPlugin::make());
 
             $panel->plugin($plugin);
         }

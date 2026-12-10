@@ -79,13 +79,16 @@ class ImportBulkAction extends ImportAction
         $headers = true;
 
         while ($files->isNotEmpty()) {
-            $stream = $files->first() |> $this->getUploadedFileStream(...);
+            /** @var TemporaryUploadedFile $file */
+            $file = $files->shift();
+
+            $stream = $this->getUploadedFileStream($file);
 
             if ($stream === false) {
                 continue;
             }
 
-            $response = $files->shift();
+            $response = $file;
 
             $reader = Reader::createFromStream($stream);
 
@@ -107,9 +110,7 @@ class ImportBulkAction extends ImportAction
 
         $response ?? RuntimeException::throw('Unable to merge CSV files');
 
-        $file = $response->getRealPath();
-
-        Filesystem::put($file, $writer);
+        Filesystem::put($response->getRealPath(), $writer);
 
         return $response;
     }
