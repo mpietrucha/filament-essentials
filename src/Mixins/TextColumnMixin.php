@@ -13,6 +13,7 @@ use Mpietrucha\Filament\Essentials\Actions\TableColumnAction;
 use Mpietrucha\Filament\Essentials\Blade;
 use Mpietrucha\Filament\Essentials\Mixins\Concerns\InteractsWithPrice;
 use Mpietrucha\Laravel\Essentials\Macro\MixinProperty;
+use Mpietrucha\Support\Concerns\Cloneable;
 
 use function Filament\Support\generate_icon_html;
 
@@ -21,6 +22,7 @@ use function Filament\Support\generate_icon_html;
  */
 trait TextColumnMixin
 {
+    use Cloneable;
     use InteractsWithPrice;
 
     public function withLimitBadge(): static
@@ -59,7 +61,7 @@ trait TextColumnMixin
         MixinProperty::set($this, 'iconAction', $action);
 
         $existingIconClosure = match (true) {
-            $this->hasIcon() => (clone $this)->getIcon(...),
+            $this->hasIcon() => $this->clone()->getIcon(...),
             default => null
         };
 
