@@ -107,7 +107,6 @@ class ViewAction extends FilamentViewAction
         return $this;
     }
 
-    #[\Override]
     public function prepareModalAction(Action $action): Action
     {
         if ($action instanceof EditAction) {

@@ -26,22 +26,18 @@ class TranslationResource extends FilamentResource
     use HasLabels;
     use HasNavigation;
 
-    #[\Override]
     protected static ?string $model = LanguageLine::class;
 
-    #[\Override]
     public static function form(Schema $schema): Schema
     {
         return TranslationForm::configure($schema);
     }
 
-    #[\Override]
     public static function infolist(Schema $schema): Schema
     {
         return TranslationInfolist::configure($schema);
     }
 
-    #[\Override]
     public static function table(Table $table): Table
     {
         return TranslationsTable::configure($table);
@@ -50,7 +46,6 @@ class TranslationResource extends FilamentResource
     /**
      * @return array<string, PageRegistration>
      */
-    #[\Override]
     public static function getPages(): array
     {
         return [

@@ -23,10 +23,8 @@ class DiscountsPlugin extends Plugin
     /**
      * @var FilamentResource
      */
-    #[\Override]
     protected string $defaultResource = DiscountResource::class;
 
-    #[\Override]
     protected bool $shouldRegisterResource = false;
 
     /**

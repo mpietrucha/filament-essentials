@@ -14,7 +14,6 @@ class ImportAction extends FilamentImportAction
     /**
      * @param  null|CsvReader  $reader
      */
-    #[\Override]
     public function getCsvDelimiter(?Reader $reader = null): ?string
     {
         $delimiter = parent::getCsvDelimiter($reader);
@@ -33,7 +32,6 @@ class ImportAction extends FilamentImportAction
     /**
      * @param  resource  $resource
      */
-    #[\Override]
     protected function detectCsvEncoding(mixed $resource): ?string
     {
         return $this->detectCsvBomEncoding($resource) ?? parent::detectCsvEncoding($resource);

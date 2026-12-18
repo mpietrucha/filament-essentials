@@ -13,13 +13,11 @@ use Mpietrucha\Filament\Essentials\Resources\Discounts\DiscountResource;
 
 class DiscountsRelationManager extends RelationManager
 {
-    #[\Override]
     protected static string $relationship = 'discounts';
 
     /**
      * @return class-string<DiscountResource>
      */
-    #[\Override]
     public static function getRelatedResource(): string
     {
         /** @var class-string<DiscountResource> */

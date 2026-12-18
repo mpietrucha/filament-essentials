@@ -9,6 +9,7 @@ use Rector\DeadCode\Rector\Node\RemoveNonExistingVarAnnotationRector;
 use Rector\DeadCode\Rector\Property\RemoveUselessVarTagRector;
 use Rector\Php55\Rector\FuncCall\GetCalledClassToStaticClassRector;
 use Rector\Php74\Rector\Closure\ClosureToArrowFunctionRector;
+use Rector\Php85\Rector\Property\AddOverrideAttributeToOverriddenPropertiesRector;
 use RectorFilament\Rector\MethodCall\FilamentUtilityInjectionTypeRector;
 use RectorFilament\Rector\MethodCall\LivewireComponentParamNameRector;
 use RectorFilament\Rector\MethodCall\ModelToRecordClosureParamRector;
@@ -31,6 +32,7 @@ return RectorConfig::configure()
         GetCalledClassToStaticClassRector::class,
         SignaturePropertyToSignatureAttributeRector::class,
         DescriptionPropertyToDescriptionAttributeRector::class,
+        AddOverrideAttributeToOverriddenPropertiesRector::class,
         RemoveUselessVarTagRector::class => [
             'src/Mixins/TextColumnMixin.php',
             'src/Resources/Discounts/Schemas/DiscountForm.php',

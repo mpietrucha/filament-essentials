@@ -34,25 +34,21 @@ class DiscountResource extends FilamentResource
     use HasLabels;
     use HasNavigation;
 
-    #[\Override]
     public static function getModel(): string
     {
         return Discount::getModel();
     }
 
-    #[\Override]
     public static function form(Schema $schema): Schema
     {
         return DiscountForm::configure($schema);
     }
 
-    #[\Override]
     public static function infolist(Schema $schema): Schema
     {
         return DiscountInfolist::configure($schema);
     }
 
-    #[\Override]
     public static function table(Table $table): Table
     {
         return DiscountsTable::configure($table);
@@ -61,7 +57,6 @@ class DiscountResource extends FilamentResource
     /**
      * @return array<string, PageRegistration>
      */
-    #[\Override]
     public static function getPages(): array
     {
         return [

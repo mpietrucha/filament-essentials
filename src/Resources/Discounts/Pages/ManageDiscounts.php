@@ -9,7 +9,6 @@ use Mpietrucha\Filament\Essentials\Plugins\DiscountsPlugin;
 
 class ManageDiscounts extends ManageRecords
 {
-    #[\Override]
     public static function getResource(): string
     {
         return DiscountsPlugin::get()->getResource();

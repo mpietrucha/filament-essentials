@@ -16,13 +16,11 @@ class UpgradeFilamentCommand extends Command
     /**
      * @var string
      */
-    #[\Override]
     protected $signature = 'essentials:upgrade-filament';
 
     /**
      * @var string
      */
-    #[\Override]
     protected $description = 'Patch Filament source to enable additional features';
 
     public function handle(): void

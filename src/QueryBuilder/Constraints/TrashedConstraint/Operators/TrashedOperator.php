@@ -11,13 +11,11 @@ use Illuminate\Database\Eloquent\Model;
  */
 class TrashedOperator extends Operator
 {
-    #[\Override]
     public function getName(): string
     {
         return 'trashed';
     }
 
-    #[\Override]
     public function getLabel(): string
     {
         return match (true) {
@@ -26,7 +24,6 @@ class TrashedOperator extends Operator
         };
     }
 
-    #[\Override]
     public function getSummary(): string
     {
         return $this->getLabel();
@@ -36,7 +33,6 @@ class TrashedOperator extends Operator
      * @param  TrashedOperatorQuery  $builder
      * @return TrashedOperatorQuery
      */
-    #[\Override]
     public function applyToBaseFilterQuery(Builder $builder): Builder
     {
         /** @var TrashedOperatorQuery */

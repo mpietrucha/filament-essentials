@@ -14,7 +14,6 @@ class ManageTranslations extends ManageRecords
     /**
      * @return class-string<TranslationResource>
      */
-    #[\Override]
     public static function getResource(): string
     {
         /** @var class-string<TranslationResource> */
@@ -24,7 +23,6 @@ class ManageTranslations extends ManageRecords
     /**
      * @return list<Action>
      */
-    #[\Override]
     protected function getHeaderActions(): array
     {
         return [

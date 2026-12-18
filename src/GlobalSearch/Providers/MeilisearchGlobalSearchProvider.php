@@ -32,7 +32,6 @@ class MeilisearchGlobalSearchProvider extends ScoutGlobalSearchProvider
      */
     protected static ?Collection $currentSearchHits = null;
 
-    #[\Override]
     protected static function getScoutSearchBuilder(string $model, string $query, ?Closure $callback = null): Builder
     {
         $meilisearchOptions = config()->array('filament-essentials.scout.meilisearch.options');
@@ -54,7 +53,6 @@ class MeilisearchGlobalSearchProvider extends ScoutGlobalSearchProvider
         });
     }
 
-    #[\Override]
     protected static function getResourceResultTitle(string $resource, Model $record): Htmlable|string
     {
         $title = Arr::get(static::getCurrentSearchFormattedHit(), $resource::getRecordTitleAttribute());
@@ -72,7 +70,6 @@ class MeilisearchGlobalSearchProvider extends ScoutGlobalSearchProvider
      * This allows attribute names to be resolved against Meilisearch `_formatted` hits,
      * while the label is used as the display key in the search result UI.
      */
-    #[\Override]
     protected static function getResourceResultDetails(string $resource, Model $record): array
     {
         $details = parent::getResourceResultDetails($resource, $record);

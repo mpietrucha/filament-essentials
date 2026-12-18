@@ -22,7 +22,6 @@ use SplTempFileObject;
 
 class ImportBulkAction extends ImportAction
 {
-    #[\Override]
     public function getSchema(Schema $schema): ?Schema
     {
         $schema = parent::getSchema($schema);

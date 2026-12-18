@@ -16,7 +16,7 @@ use Mpietrucha\Support\Arr;
 
 if (class_exists(ArchilexAdvancedFilter::class)) {
     /**
-     * @phpstan-type ListCollection Collection<int, non-falsy-string>
+     * @phpstan-type ListCollection Collection<int, string>
      * @phpstan-type FormData array<string, mixed>
      * @phpstan-type EloquentBuilder Builder<Model>
      * @phpstan-type OperatorArray array<string, string>
@@ -28,7 +28,6 @@ if (class_exists(ArchilexAdvancedFilter::class)) {
          * @param  FormData  $data
          * @return FormData
          */
-        #[\Override]
         protected function getFilterIndicators(ArchilexAdvancedFilter $archilexAdvancedFilter, array $data): array
         {
             /** @var FormData $indicators */
@@ -44,7 +43,6 @@ if (class_exists(ArchilexAdvancedFilter::class)) {
             });
         }
 
-        #[\Override]
         protected function getTextColumnFilter(Column $column): BaseFilter
         {
             if (! $this->aggregatesRelationship($column) && $this->getColumnType($column) === 'text') {

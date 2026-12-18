@@ -23,7 +23,6 @@ class TranslationsPlugin extends Plugin
     /**
      * @var FilamentResource
      */
-    #[\Override]
     protected string $defaultResource = TranslationResource::class;
 
     /**

@@ -265,6 +265,7 @@ if (class_exists(ArchilexTextFilter::class)) {
                 $this->getListValue($data)
             );
 
+            /** @var ListCollection */
             return Collection::make($values)->map(Str::squish(...))->filter();
         }
 

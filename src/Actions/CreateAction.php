@@ -12,7 +12,6 @@ class CreateAction extends FilamentCreateAction
 {
     protected ?Model $parentRecord = null;
 
-    #[\Override]
     public function record(null|array|Closure|Model|string $record): static
     {
         parent::record($record);
@@ -33,7 +32,6 @@ class CreateAction extends FilamentCreateAction
         return $this->parentRecord;
     }
 
-    #[\Override]
     protected function resolveDefaultClosureDependencyForEvaluationByName(string $parameterName): array
     {
         if ($parameterName === 'parentRecord') {
