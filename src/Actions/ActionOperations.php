@@ -7,7 +7,7 @@ use Filament\Actions\CreateAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\ViewAction;
 use Filament\Support\Enums\Operation;
-use Mpietrucha\Support\ScopedProperty\Concerns\HasScopedProperties;
+use Mpietrucha\Support\Concerns\HasScopedProperties;
 
 abstract class ActionOperations
 {
