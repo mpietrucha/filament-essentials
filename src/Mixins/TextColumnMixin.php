@@ -12,7 +12,7 @@ use Illuminate\Support\HtmlString;
 use Mpietrucha\Filament\Essentials\Actions\TableColumnAction;
 use Mpietrucha\Filament\Essentials\Blade;
 use Mpietrucha\Filament\Essentials\Mixins\Concerns\InteractsWithPrice;
-use Mpietrucha\Laravel\Essentials\Macro\MixinProperty;
+use Mpietrucha\Support\ScopedProperty;
 
 use function Filament\Support\generate_icon_html;
 
@@ -56,7 +56,7 @@ trait TextColumnMixin
 
     public function iconAction(Action $action): static
     {
-        MixinProperty::set($this, 'iconAction', $action);
+        ScopedProperty::set($this, 'iconAction', $action);
 
         $existingIconClosure = match (true) {
             $this->hasIcon() => (clone $this)->getIcon(...),
@@ -95,6 +95,6 @@ trait TextColumnMixin
     public function getIconAction(): ?Action
     {
         /** @var null|Action */
-        return MixinProperty::get($this, 'iconAction');
+        return ScopedProperty::get($this, 'iconAction');
     }
 }

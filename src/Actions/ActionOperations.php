@@ -7,11 +7,11 @@ use Filament\Actions\CreateAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\ViewAction;
 use Filament\Support\Enums\Operation;
-use Mpietrucha\Laravel\Essentials\Macro\Concerns\InteractsWithMixinProperty;
+use Mpietrucha\Support\ScopedProperty\Concerns\HasScopedProperties;
 
 abstract class ActionOperations
 {
-    use InteractsWithMixinProperty;
+    use HasScopedProperties;
 
     public static function get(Action $action): ?Operation
     {
@@ -20,12 +20,12 @@ abstract class ActionOperations
             $action instanceof CreateAction => Operation::Create,
             $action instanceof EditAction => Operation::Edit,
             $action instanceof ViewAction => Operation::View,
-            default => static::getMixinProperty($action),
+            default => static::getScopedProperty($action, 'operation'),
         };
     }
 
     public static function set(Action $action, Operation $operation): void
     {
-        static::setMixinProperty($action, $operation);
+        static::setScopedProperty($action, 'operation', $operation);
     }
 }
