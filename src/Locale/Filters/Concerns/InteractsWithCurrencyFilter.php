@@ -20,7 +20,7 @@ trait InteractsWithCurrencyFilter
 
         $this->searchable();
 
-        Currency::enum() |> $this->options(...);
+        Currency::getEnum() |> $this->options(...);
     }
 
     public static function make(?string $name = null, ?string $relationship = null): static

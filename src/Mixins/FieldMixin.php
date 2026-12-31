@@ -39,7 +39,9 @@ trait FieldMixin
                 return $defaultLocale ?? $requiredLocales->first() ?? Locale::get()->code();
             },
             supportedLocales: static function (): array {
-                return Locale::enum()::collection()->mapWithKeys(static fn (LocaleInterface $locale): array => [
+                $localeEnum = Locale::getEnum();
+
+                return $localeEnum::collection()->mapWithKeys(static fn (LocaleInterface $locale): array => [
                     $locale->code() => $locale->code() |> Str::upper(...),
                 ])->all();
             },

@@ -53,7 +53,7 @@ class TranslationsTable
                     return Collection::make($text)
                         ->filter()
                         ->map(static function (string $text, string $locale): HtmlString {
-                            $locale = Locale::enum()::from($locale);
+                            $locale = Locale::getEnum()::from($locale);
 
                             return new HtmlString(sprintf(
                                 '%s%s',

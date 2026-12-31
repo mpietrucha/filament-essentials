@@ -55,7 +55,7 @@ trait ImportColumnMixin
                 return $state;
             }
 
-            $localeEnum = Locale::enum();
+            $localeEnum = Locale::getEnum();
 
             /** @phpstan-ignore return.type */
             return $localeEnum::collection()->map(static fn (LocaleInterface $locale): ?string => $localeEnum::with(

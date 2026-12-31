@@ -43,7 +43,7 @@ class TranslationForm
                 ->label(__('filament-essentials::translations-plugin.form.text'))
                 ->required()
                 ->columnSpanFull()
-                ->translate(requiredLocales: Locale::enum()::default()),
+                ->translate(requiredLocales: Locale::getEnum()::default()),
         ];
     }
 }

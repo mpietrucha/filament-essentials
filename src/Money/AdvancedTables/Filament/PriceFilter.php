@@ -129,7 +129,7 @@ if (class_exists(ArchilexFilter::class)) {
 
         public function withLocale(mixed $locale): static
         {
-            $this->locale = Locale::enum()::build($locale)->code();
+            $this->locale = Locale::getEnum()::build($locale)->code();
 
             return $this;
         }
@@ -215,7 +215,7 @@ if (class_exists(ArchilexFilter::class)) {
                 /** @var string */
                 return $this->targetCurrency;
             } catch (Throwable) {
-                return $this->targetCurrency = Currency::enum()::default()->symbol();
+                return $this->targetCurrency = Currency::getEnum()::default()->symbol();
             }
         }
 
