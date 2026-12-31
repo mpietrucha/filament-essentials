@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Mpietrucha\Filament\Essentials\Console\Commands;
 
 use Filament\Tables\Columns\TextColumn;
+use Illuminate\Database\Eloquent\Model;
 use Mpietrucha\Filament\Essentials\Actions\TableColumnAction;
 use Mpietrucha\Laravel\Essentials\Console\Command;
 use Mpietrucha\Support\ClassNamespace;
@@ -97,6 +98,14 @@ class UpgradeFilamentCommand extends Command
             $interactsWithActions,
             $from = '$column->getAction() === $resolvedAction',
             sprintf('%s || ($column instanceof %s && $column->getIconAction() === $resolvedAction)', $from, $textColumn),
+        );
+
+        $model = ClassNamespace::canonicalize(Model::class);
+
+        $this->replace(
+            $interactsWithActions,
+            $from = '$originalRecord = ($mountedActions[0]->getRootGroup() ?? $mountedActions[0])->getRecord();',
+            sprintf('%s if (! $originalRecord instanceof %s || ! $originalRecord->is($record)) { return true; }', $from, $model),
         );
     }
 
