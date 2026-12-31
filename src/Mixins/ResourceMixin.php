@@ -94,6 +94,8 @@ trait ResourceMixin
             return __('filament-actions::create.single.modal.heading', ['label' => $label]);
         });
 
+        static::getCreateAuthorizationResponse(...) |> $action->authorize(...);
+
         static::getModel() |> $action->model(...);
 
         return $action;
@@ -123,6 +125,8 @@ trait ResourceMixin
             /** @phpstan-ignore method.notFound */
             $action->relationship($relationship);
         }
+
+        $action->modal();
 
         static::configureActionSchema($action, $resourceSchema);
 
