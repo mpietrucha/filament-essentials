@@ -101,7 +101,7 @@ if (class_exists(ArchilexFilter::class)) {
                     return null;
                 }
 
-                return Indicator::make($indicator)->attribute(TextAttribute::OPERATOR);
+                return Indicator::make($indicator)->attribute($operator = TextAttribute::OPERATOR)->removeField($operator);
             });
         }
 

@@ -26,7 +26,7 @@ if (class_exists(ArchilexIndicator::class)) {
                 return $key;
             }
 
-            return Qualifier::build(Qualifier::prefix($key) ?? $key, $this->attribute);
+            return Qualifier::build($this->attribute, Qualifier::prefix($key) ?? $key);
         }
     }
 } else {
